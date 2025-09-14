@@ -309,3 +309,4 @@ The script will automatically detect and use Apple Silicon GPU (MPS) if availabl
 - **[QUICK_SETUP.md](QUICK_SETUP.md)** - Step-by-step workshop guide
 
 Enjoy your spooky classification workshop! 🎃
+# ml-visions-finetune-workshop
