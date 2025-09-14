@@ -1,0 +1,2 @@
+{'timestamp': '2025-09-14T12:38:49.644144', 'base_model': 'best_etanv1.pt', 'new_model': 'best_etanv2.pt', 'epochs': 90, 'dataset_size': 461}
+Sun Sep 14 12:44:56 MDT 2025: Trained best_etanv2.pt from best_etanv1.pt with      863 images (15 epochs)

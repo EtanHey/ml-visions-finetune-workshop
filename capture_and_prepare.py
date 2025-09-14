@@ -22,8 +22,8 @@ def main():
     """Main workflow combining video capture and frame extraction."""
     print("=== Hand Classification Dataset Creator ===")
     print("This tool will:")
-    print("1. Record two 20-second videos (hands and no hands)")
-    print("2. Extract frames at 5 fps (100 images each)")
+    print("1. Record two 60-second videos (hands and no hands)")
+    print("2. Extract frames at 5 fps (300 images each)")
     print("3. Create/expand a balanced dataset")
     print("4. Split 80/20 for training/validation")
     
